@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>GymWorld - Autentificare / Înregistrare</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background-color: #333; color: white; padding: 15px 20px; }
+        header a { color: white; text-decoration: none; font-weight: bold; }
+        .container { max-width: 900px; margin: 40px auto; padding: 20px; width: 100%; box-sizing: border-box; }
+        .auth-boxes { display: flex; gap: 30px; justify-content: space-between; flex-wrap: wrap; }
+        .auth-card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); flex: 1; min-width: 280px; }
+        .auth-card h2 { margin-top: 0; border-bottom: 2px solid #007bff; padding-bottom: 10px; color: #333; }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .form-group input { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .btn { width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: bold; }
+        .btn:hover { background-color: #0056b3; }
+        .btn-secondary { background-color: #6c757d; }
+        .btn-secondary:hover { background-color: #5a6268; }
+        .info-text { font-size: 13px; color: #666; margin-top: 10px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html">← Înapoi la Pagina Principală</a>
+    </header>
+
+    <div class="container">
+        <div class="auth-boxes">
+            
+            <div class="auth-card">
+                <h2>Autentificare</h2>
+                <form onsubmit="alert('Te-ai autentificat cu succes ca Client!'); window.location.href='index.html'; return false;">
+                    <div class="form-group">
+                        <label for="login-email">Email:</label>
+                        <input type="email" id="login-email" placeholder="nume@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Parolă:</label>
+                        <input type="password" id="login-password" placeholder="******" required>
+                    </div>
+                    <button type="submit" class="btn">Intră în cont</button>
+                </form>
+                
+                <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+                
+                <p class="info-text">Ești angajat sau administrator al unei săli?</p>
+                <button onclick="window.location.href='admin.html';" class="btn btn-secondary">Acces Panou Administrare</button>
+            </div>
+
+            <div class="auth-card">
+                <h2>Cont Nou</h2>
+                <form onsubmit="alert('Contul a fost creat cu succes! Te poți autentifica acum.'); return false;">
+                    <div class="form-group">
+                        <label for="reg-name">Nume Complet:</label>
+                        <input type="text" id="reg-name" placeholder="Popescu Ion" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-email">Email:</label>
+                        <input type="email" id="reg-email" placeholder="nume@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Parolă:</label>
+                        <input type="password" id="reg-password" placeholder="Minim 6 caractere" required>
+                    </div>
+                    <button type="submit" class="btn" style="background-color: #28a745;">Înregistrare</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

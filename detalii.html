@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalii Sală - GymWorld</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; }
+        header { background-color: #333; color: white; padding: 15px 20px; }
+        header a { color: white; text-decoration: none; font-weight: bold; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .section { margin-bottom: 30px; border-bottom: 1px solid #eee; padding-bottom: 20px; }
+        .btn { padding: 10px 15px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        .btn:hover { background-color: #0056b3; }
+        .abonament { border: 1px solid #ccc; padding: 10px; margin: 10px 0; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; }
+        textarea { width: 100%; height: 80px; margin-top: 10px; padding: 5px; box-sizing: border-box; }
+        select, input[type="text"] { padding: 8px; margin-bottom: 10px; width: 100%; box-sizing: border-box; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html">← Înapoi la căutare</a>
+    </header>
+
+    <div class="container">
+        <h1>Titan Fitness Club</h1>
+        
+        <div class="section">
+            <h2>Facilități și Program</h2>
+            <ul>
+                <li><strong>Program:</strong> Luni-Vineri: 06:00 - 23:00 | Weekend: 08:00 - 20:00</li>
+                <li><strong>Facilități:</strong> Aparate cardio, zonă greutăți libere, saună, zonă Crossfit.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Achiziționează Abonament</h2>
+            <div class="abonament">
+                <div>
+                    <strong>Abonament Lunar (Standard)</strong> - Acces nelimitat<br>
+                    Preț: 150 RON
+                </div>
+                <button class="btn" onclick="alert('Abonamentul Lunar a fost înregistrat în contul tău!')">Cumpără</button>
+            </div>
+            <div class="abonament">
+                <div>
+                    <strong>Abonament 3 Luni (Eco)</strong> - Acces nelimitat + Evaluare inițială<br>
+                    Preț: 400 RON
+                </div>
+                <button class="btn" onclick="alert('Abonamentul pe 3 luni a fost înregistrat în contul tău!')">Cumpără</button>
+            </div>
+            <div class="abonament">
+                <div>
+                    <strong>Abonament Anual (Premium)</strong> - Acces nelimitat + Saună inclusă<br>
+                    Preț: 1400 RON
+                </div>
+                <button class="btn" onclick="alert('Abonamentul Anual a fost înregistrat în contul tău!')">Cumpără</button>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Lasă o recenzie, sugestie sau reclamație</h2>
+            <form onsubmit="alert('Mesajul a fost trimis cu succes către administratori!'); return false;">
+                <label for="tip">Tip mesaj:</label>
+                <select id="tip" required>
+                    <option value="recenzie">Recenzie publică (cu rating)</option>
+                    <option value="pozitiv">Feedback pozitiv</option>
+                    <option value="sugestie">Sugestie pentru sală</option>
+                    <option value="reclamatie">Reclamație</option>
+                </select>
+
+                <input type="text" placeholder="Titlul mesajului (ex: Curățenie nota 10, Problemă aparate...)" required>
+                <textarea placeholder="Scrie textul mesajului tău aici..." required></textarea>
+                
+                <button type="submit" class="btn">Trimite</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

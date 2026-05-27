@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>GymWorld - Găsește sala perfectă</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; }
+        header { background-color: #333; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        header a { color: white; text-decoration: none; margin-left: 15px; font-weight: bold; }
+        .container { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .search-bar { display: flex; gap: 10px; margin-bottom: 20px; }
+        .search-bar input, .search-bar select { padding: 10px; border: 1px solid #ccc; border-radius: 4px; flex: 1; }
+        .btn { padding: 10px 15px; background-color: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer; text-decoration: none; }
+        .btn:hover { background-color: #218838; }
+        .gym-card { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; border-radius: 4px; }
+        .gym-card h3 { margin-top: 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GymWorld</h1>
+        <nav>
+            <a href="login.html">Autentificare / Înregistrare</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Caută săli de sport</h2>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="Introdu orașul (ex: București)...">
+            <select>
+                <option value="">Tip facilități...</option>
+                <option value="fitness">Fitness</option>
+                <option value="piscina">Piscină</option>
+            </select>
+            <button class="btn">Caută</button>
+        </div>
+
+        <div class="gym-card">
+            <h3>Titan Fitness Club</h3>
+            <p><strong>Oraș:</strong> București | <strong>Rating:</strong> 4.8/5</p>
+            <p><strong>Facilități:</strong> Sală fitness, Crossfit, Saună</p>
+            <p>Abonamente de la: <strong>150 RON</strong></p>
+            <a href="detalii.html" class="btn">Vezi detalii și cumpără abonament</a>
+        </div>
+        
+        <div class="gym-card">
+            <h3>Aqua Gym Center</h3>
+            <p><strong>Oraș:</strong> Cluj-Napoca | <strong>Rating:</strong> 4.5/5</p>
+            <p><strong>Facilități:</strong> Piscină, Aqua Gym, Fitness</p>
+            <p>Abonamente de la: <strong>200 RON</strong></p>
+            <a href="detalii.html" class="btn">Vezi detalii și cumpără abonament</a>
+        </div>
+    </div>
+
+</body>
+</html>
